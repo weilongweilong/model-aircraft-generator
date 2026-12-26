@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1024" height="1024" role="img" aria-labelledby="title">
+  <title id="title">Model Aircraft Generator · 固定翼航模生成器</title>
+  <path fill="#0D8DBA" d="M1.5 28.5 32 15.75 62.5 28.5V35.75L32 33.25 1.5 35.75Z"/>
+  <path fill="#E37523" d="M19 52.25 32 45.75 45 52.25V58L32 57 19 58Z"/>
+  <ellipse fill="#105179" cx="32" cy="31" rx="3.84" ry="29"/>
+</svg>

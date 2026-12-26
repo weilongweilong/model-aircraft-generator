@@ -1,0 +1,14 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "dd432a5e-750a-4f56-93a0-19a8fa6a6a3e",
+  "author": "Eric/王工下班啦",
+  "description": {
+    "": "Model Aircraft Generator · 固定翼航模生成器。参数化设计机身、机翼、舱盖和舵面，支持 50 种翼型和 DAT 导入。Parametric RC aircraft with a hollow fuselage, wings, hatch and control surfaces. Choose from 50 airfoils or import a DAT file."
+  },
+  "version": "5.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "iconFilename": "resources/64x64.png"
+}
