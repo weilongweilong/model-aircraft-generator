@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.manifest text eol=lf
+*.md text eol=lf
+*.png binary
+*.f3d binary
+*.zip binary
